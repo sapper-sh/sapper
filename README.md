@@ -9,6 +9,8 @@ Drills only ever write to a fresh temporary directory. sapper refuses to run a
 drill whose restore directory overlaps a data volume, the repository or its own
 state.
 
+[Quick start](#quick-start) · [Support Sapper (USDT) or request commercial support](SUPPORT.md)
+
 ## Install
 
 Linux, macOS, or inside WSL2:
