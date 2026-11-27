@@ -1,7 +1,11 @@
 # Supporting sapper
 
-sapper is free and Apache-2.0 licensed. If it saved you from a bad backup,
-you can support its development.
+sapper is free and Apache-2.0 licensed. You can use, inspect, modify and
+redistribute it under that license without paying the project. A donation or
+paid support agreement is never required to use the software.
+
+If sapper is useful to you, you can voluntarily support its continued
+development. Donations do not purchase access, priority support, or a service.
 
 ## USDT
 
@@ -17,7 +21,15 @@ These are the only addresses. The project will never message you asking for
 payment, and anyone who does is not the maintainer. Check an address against
 this file in the repository before you send.
 
-## Support contracts and Pro
+## Optional commercial services
 
-For setup help, support contracts, or sapper Pro, open an issue titled
-"commercial" and you will be contacted.
+The software remains free. Organizations that want hands-on assistance may
+request paid setup guidance, recovery-drill troubleshooting, or ongoing support.
+These are separate, optional services; they do not unlock existing features.
+
+To enquire, open an issue titled "commercial" with a brief description of your
+requirements. Do not include passwords, backup data, private repository URLs,
+wallet secrets, or other confidential information in a public issue.
+
+No service or payment is committed until the scope, price and terms have been
+agreed. Never send payment in response to an unsolicited message.
